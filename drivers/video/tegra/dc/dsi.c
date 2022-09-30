@@ -4713,7 +4713,7 @@ static int _tegra_dc_dsi_init(struct tegra_dc *dc)
 				goto err_dsi_clk_put;
 			}
 			/* Reset dsi module if not initialized by bootloader */
-			if (!dc->initialized)
+			if (!dc->bl_initialized)
 				reset_control_reset(dsi_reset);
 		}
 
