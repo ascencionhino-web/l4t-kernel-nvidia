@@ -1,5 +1,8 @@
 /*
- * Copyright (c) 2011-2022, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+ * arch/arm/mach-tegra/latency_allowance.c
+ *
+ * Copyright (C) 2011-2022, NVIDIA CORPORATION. All rights reserved.
+ * Copyright (c) 2021, CTCaer
  *
  * This software is licensed under the terms of the GNU General Public
  * License version 2, as published by the Free Software Foundation, and
