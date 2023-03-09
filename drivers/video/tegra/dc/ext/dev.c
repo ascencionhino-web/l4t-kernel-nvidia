@@ -2424,7 +2424,9 @@ static int tegra_dc_ext_set_cmu(struct tegra_dc_ext_user *user,
 	if (!cmu)
 		return -ENOMEM;
 
-	dc->pdata->cmu_enable = args->cmu_enable;
+	if (dc->pdata->cmu_enable != args->cmu_enable)
+		tegra_dc_cmu_enable(dc, args->cmu_enable);
+
 	for (i = 0; i < 256; i++)
 		cmu->lut1[i] = args->lut1[i];
 
